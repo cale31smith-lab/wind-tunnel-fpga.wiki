@@ -4,15 +4,12 @@
 
 > TODO: photo of the finished setup.
 
-**Demo:** [YouTube](https://www.youtube.com/watch?v=VIDEO_ID) (TODO)
+> TODO: 2–3 sentence summary.
 
-> TODO: 3–4 sentence TL;DR: a closed-loop fan speed controller for a 3D-printed wind tunnel, all in Verilog on a DE1-SoC. It holds a target RPM with PID, runs step tests on itself, auto-tunes its gains, and graphs it live on VGA.
-
-## Contents
 1. [Problem](1.-Problem)
 2. [Background](2.-Background)
 3. [Design](3.-Design)
 4. [Results](4.-Results)
-5. [Using and Extending](5.-Using-and-Extending)
-6. [Conclusion](6.-Conclusion)
+5. [Conclusion](5.-Conclusion)
+6. [Pictures and Video](6.-Pictures-and-Video)
 7. [Citations](7.-Citations)
